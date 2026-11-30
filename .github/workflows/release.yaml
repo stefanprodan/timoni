@@ -31,7 +31,7 @@ jobs:
           check-latest: true
           cache: false
       - name: Setup Syft
-        uses: anchore/sbom-action/download-syft@66cbf4bc1f1c0d2edc94016e65bc221b6bb0ad6c # v0.24.3
+        uses: anchore/sbom-action/download-syft@dfcb83b97731532d72be422cbc51ee64adb6fd56 # v0.24.4
       - name: Version info
         id: ver
         run: |
@@ -74,7 +74,7 @@ jobs:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Setup Cosign
-        uses: sigstore/cosign-installer@756fe2d284c7292c4e9b62c8a28f1e5629c59532 # v4.1.3
+        uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
       - name: Setup Timoni
         uses: ./actions/setup
       - name: Login to GHCR
@@ -142,7 +142,7 @@ jobs:
       # The goreleaser job already attested the archives, so it only links
       # that provenance. See https://packslip.dev.
       - name: Publish packslip
-        uses: jdx/packslip@e0340e0c1d10c90a434de2b90f3a1ba345923564 # v1.11.4
+        uses: jdx/packslip@9d5b1c469ba90d26b6dbd0a0162e84a95da524d5 # v1.11.5
         with:
           download: timoni_*_darwin_*.tar.gz timoni_*_linux_*.tar.gz timoni_*_windows_*.zip
           bin: timoni
