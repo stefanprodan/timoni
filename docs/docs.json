@@ -247,6 +247,14 @@
     {
       "source": "/module-distribution",
       "destination": "/cue/module/publishing"
+    },
+    {
+      "source": "/bundles",
+      "destination": "/bundle"
+    },
+    {
+      "source": "/timoni_artifact_digest",
+      "destination": "/cmd/timoni_artifact_digest"
     }
   ],
   "errors": {
