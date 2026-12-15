@@ -138,7 +138,7 @@ where you'll define the configuration of the Flux controllers and their settings
     persistent storage for Flux artifacts cache to speed up the startup after a pod eviction.
 
     To grant Flux access to cloud resources such as container registries (for pulling OCI artifacts)
-    or KMS (for secretes decryption), you can use Kubernetes Workload Identity to bind the `flux`
+    or KMS (for secrets decryption), you can use Kubernetes Workload Identity to bind the `flux`
     service account from the `flux-system` namespace to an IAM role.
 
     For example, on an EKS cluster with IRSA enabled, grant Flux access to ECR
